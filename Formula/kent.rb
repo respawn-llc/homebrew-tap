@@ -1,15 +1,12 @@
 class Kent < Formula
   desc "Minimal terminal coding agent for professional engineering workflows"
   homepage "https://github.com/respawn-llc/kent"
-  url "https://github.com/respawn-llc/kent/releases/download/v2.14.0/kent_2.14.0_darwin_arm64.tar.gz"
-  sha256 "61ae67a3ff25d937b1c2daba8392dd6d7b7bc7af876b1a01cf876fbf45da694a"
+  url "https://github.com/respawn-llc/kent/releases/download/v2.15.0/kent_2.15.0_darwin_arm64.tar.gz"
+  sha256 "34d83ee44b948dc5207c77bcaf1265830e7f000ed3fcd2d15d38731c5e6d209a"
   license "AGPL-3.0-only"
 
   bottle do
     root_url "https://ghcr.io/v2/respawn-llc/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "5c2a2e4e5f3a1f8be22aae66114988f52a20e866ba8e81553b8e5e5b582d007c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "0f0ad37f660d57f91ebd431926420c8b176833b81d83a7b6d092f83d5031c29f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "b2ee78db9ed551aeaa9e15f67a92d9cb220acbf5fb4f706c7e5306daa74afe49"
   end
 
   depends_on "ripgrep"
@@ -20,12 +17,12 @@ class Kent < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/respawn-llc/kent/releases/download/v2.14.0/kent_2.14.0_linux_arm64.tar.gz"
-      sha256 "d7595acc8aaa76050e28207cf55a2e6c2f46abcc71f0104d7d76608a11b57659"
+      url "https://github.com/respawn-llc/kent/releases/download/v2.15.0/kent_2.15.0_linux_arm64.tar.gz"
+      sha256 "5b0c92167e086f7a06e62a416ba694561781d46fcea43a305928bc4894087600"
     end
     on_intel do
-      url "https://github.com/respawn-llc/kent/releases/download/v2.14.0/kent_2.14.0_linux_amd64.tar.gz"
-      sha256 "133e62ee5fd1fbd73c7e7c1b2daf4854291dcaab6cef827aa6d7f9ff8771cb9a"
+      url "https://github.com/respawn-llc/kent/releases/download/v2.15.0/kent_2.15.0_linux_amd64.tar.gz"
+      sha256 "363ee6db25b9e8135aa362c8b56fff6b769fddc8e44d8753650b6ad3a35336d9"
     end
   end
 
