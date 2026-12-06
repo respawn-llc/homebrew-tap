@@ -63,6 +63,14 @@ jobs:
         if: steps.pr.outputs.should_run == 'true'
         uses: Homebrew/actions/git-user-config@main
 
+      - name: Install Skopeo for bottle upload
+        if: steps.pr.outputs.should_run == 'true'
+        run: |
+          brew install skopeo
+          skopeo_bin="$(brew --prefix skopeo)/bin"
+          "$skopeo_bin/skopeo" copy --multi-arch=all --help >/dev/null
+          echo "$skopeo_bin" >> "$GITHUB_PATH"
+
       - name: Pull bottles
         if: steps.pr.outputs.should_run == 'true'
         env:
