@@ -66,10 +66,10 @@ jobs:
       - name: Install Skopeo for bottle upload
         if: steps.pr.outputs.should_run == 'true'
         run: |
+          sudo apt-get remove -y skopeo
           brew install skopeo
-          skopeo_bin="$(brew --prefix skopeo)/bin"
-          "$skopeo_bin/skopeo" copy --multi-arch=all --help >/dev/null
-          echo "$skopeo_bin" >> "$GITHUB_PATH"
+          test ! -x /usr/bin/skopeo
+          "$(brew --prefix skopeo)/bin/skopeo" copy --multi-arch=all --help >/dev/null
 
       - name: Pull bottles
         if: steps.pr.outputs.should_run == 'true'
