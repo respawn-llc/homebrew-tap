@@ -7,6 +7,10 @@ class Kent < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/respawn-llc/tap"
+    manifest_sha256 "39411a9a34fdc273069bad127e7905b337e44da9cbe1577adfeafd11e3fc979f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "1af4ac487e060b8e19a4da55d846054fc406300f94a4cbe557312a2b6b23fd6f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "929e9a3995994a77acf4c73bee82fed79966500c9dc18886bfd80928c28f36ca"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "2e1d08d944cb89775ccd7f77581b73e77798c2bba45692cbce5f2b7c3c47b779"
   end
 
   depends_on "ripgrep"
