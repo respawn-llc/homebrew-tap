@@ -1,6 +1,6 @@
 cask "kent-desktop" do
-  version "2.15.0"
-  sha256 "62aa3382743102744861febe9beede67353339d94787f45df69215f9145941ad"
+  version "2.16.0"
+  sha256 "a2366ffc3c4d268a5e184c20cca338aaf458477a65e00d2199cba97cef7a389c"
 
   url "https://github.com/respawn-llc/kent/releases/download/v#{version}/Kent_#{version}_aarch64.dmg"
   name "Kent"
